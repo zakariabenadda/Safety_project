@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Documents\\TcXaeShell\\Homework_safety\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7891565A-09AA-4529-83DB-6F41A6C5136D}|TwinCAT Project3\\Safety_module32\\Safety_module32.splcproj|C:\\Users\\PC\\Documents\\TcXaeShell\\Homework_safety\\TwinCAT Project3\\Safety_module32\\TwinSafeGroup1\\TwinSafeGroup1.sal||{7A10FA58-4F3A-4BE2-A36F-EDD9FB94AB85}",
+      "RelativeMoniker": "D:0:0:{7891565A-09AA-4529-83DB-6F41A6C5136D}|TwinCAT Project3\\Safety_module32\\Safety_module32.splcproj|solutionrelative:TwinCAT Project3\\Safety_module32\\TwinSafeGroup1\\TwinSafeGroup1.sal||{7A10FA58-4F3A-4BE2-A36F-EDD9FB94AB85}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TwinSafeGroup1.sal",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\TcXaeShell\\Homework_safety\\TwinCAT Project3\\Safety_module32\\TwinSafeGroup1\\TwinSafeGroup1.sal",
+              "RelativeDocumentMoniker": "TwinCAT Project3\\Safety_module32\\TwinSafeGroup1\\TwinSafeGroup1.sal",
+              "ToolTip": "C:\\Users\\PC\\Documents\\TcXaeShell\\Homework_safety\\TwinCAT Project3\\Safety_module32\\TwinSafeGroup1\\TwinSafeGroup1.sal",
+              "RelativeToolTip": "TwinCAT Project3\\Safety_module32\\TwinSafeGroup1\\TwinSafeGroup1.sal",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-26T23:04:49.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

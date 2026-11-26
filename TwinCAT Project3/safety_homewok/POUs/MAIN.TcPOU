@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{d13f73fb-0d69-4bef-8573-69bd79e5b71e}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[bRunSafety := TRUE;
+bRestart   := bButtonReset;
+bErrAck    := bButtonReset;]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
