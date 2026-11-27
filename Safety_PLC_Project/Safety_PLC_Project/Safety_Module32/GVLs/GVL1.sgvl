@@ -1,0 +1,445 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<GlobalVariables Crc="3528339979" Id="3885af3f-45a8-4421-9705-14974762931b" FileFormatVersion="1.0">
+  <Variable Id="51549938-338d-4ba7-ae2d-b0d0b257b43d">
+    <Name>EStop_Box_1</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="0f4a649f-e767-43c5-9c64-65cd2ea8db91">
+        <SdsId>3</SdsId>
+        <ChannelId>5</ChannelId>
+        <FunctionId>1614872833</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="bbe33167-88be-409e-b2f0-19cbbf8c41aa">
+        <ModelElementId>bde722f0-adf6-4080-9a6e-095077467e44</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="11395dcb-e5c1-4ad3-b890-71563ab633ea">
+    <Name>EStop_Box_2</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="5b8ef126-bd7e-4ffc-b18e-2ebd15a159d1">
+        <SdsId>3</SdsId>
+        <ChannelId>6</ChannelId>
+        <FunctionId>1614873089</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="72dec29a-99e7-4046-a537-4f1cd5d95747">
+        <ModelElementId>bde21062-0331-4237-af70-81e336177d28</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="466c5b46-5eb8-48f4-af92-1c99852bb77a">
+    <Name>EStop_Panel_1</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="3cdd7ea8-24eb-4ebf-bd41-2af4825fa744">
+        <SdsId>3</SdsId>
+        <ChannelId>8</ChannelId>
+        <FunctionId>1615921409</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="25be2368-79ac-4ec9-a2ce-5ca47c700ef4">
+        <ModelElementId>428b1eb4-e4c2-4e86-8248-3147eb8804c8</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="eb9a5fa4-2e61-4f7d-ab03-05e84d7f8aef">
+    <Name>EStop_Panel_2</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="e0ec5acc-1b19-461c-a01b-b44378f304ab">
+        <SdsId>3</SdsId>
+        <ChannelId>9</ChannelId>
+        <FunctionId>1615921665</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="fb79d048-9bef-46e8-ba78-9385c0ff69a3">
+        <ModelElementId>52dc8cf6-eb08-4895-a1b4-026a411db4c0</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="c6caee65-e5ed-4d6c-9de5-cc929ba3283b">
+    <Name>Pressure_1</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="e07bb6eb-6e51-4a2d-9ba2-9748b1613529">
+        <SdsId>3</SdsId>
+        <ChannelId>11</ChannelId>
+        <FunctionId>1616969985</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages />
+  </Variable>
+  <Variable Id="ce4619ea-d566-473a-b086-17925c600e66">
+    <Name>Pressure_2</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="2801718d-3a1a-4126-9b65-9fbe221f1b73">
+        <SdsId>3</SdsId>
+        <ChannelId>12</ChannelId>
+        <FunctionId>1616970241</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages />
+  </Variable>
+  <Variable Id="61d5aaa2-454c-4f10-a9fc-1dfeba69d2db">
+    <Name>LightCurtain_1</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="bed0c466-0ac7-4c0b-9134-1403738f8337">
+        <SdsId>3</SdsId>
+        <ChannelId>14</ChannelId>
+        <FunctionId>1618018561</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="e2d85b2b-c85e-436f-bbc2-0171704424e2">
+        <ModelElementId>1463abf2-37a3-49c9-9cd1-9406e6dd5772</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="1fb44cc2-fd1c-44f1-8534-422e3369cd2a">
+    <Name>LightCurtain_2</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="11530250-8f30-4145-a80b-046ffce1b432">
+        <SdsId>3</SdsId>
+        <ChannelId>15</ChannelId>
+        <FunctionId>1618018817</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="83c40e0d-bd01-486d-ae1f-0a262887795b">
+        <ModelElementId>04a7bdea-eef0-4ab7-b534-4af4082a1dcd</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="d5bf02a3-0d31-440e-ae84-0b7a30432409">
+    <Name>Door_1</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="8b87b3f2-9519-4c6c-b4f1-8874739af97a">
+        <SdsId>4</SdsId>
+        <ChannelId>5</ChannelId>
+        <FunctionId>1614872833</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="64bc8174-1272-4c6a-8b2c-6a1f39640fd0">
+        <ModelElementId>aae2620b-5374-4c13-a695-4bfa77d59c6c</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="cd819855-37ea-4410-915c-ed767aff5f55">
+    <Name>Door_2</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="191c0117-772d-4837-9454-b7facb1aa8d6">
+        <SdsId>4</SdsId>
+        <ChannelId>6</ChannelId>
+        <FunctionId>1614873089</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="687c8625-7ef5-4a5b-841e-b0ef685c20b4">
+        <ModelElementId>f9163cb0-90f0-49ee-a649-f24ca61c9d7c</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="ae4b1799-2288-43d7-adf7-70e9a3c4a935">
+    <Name>Drawer1_1</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="2ff7fc1d-cdd6-448f-b700-b5515e3d190e">
+        <SdsId>4</SdsId>
+        <ChannelId>8</ChannelId>
+        <FunctionId>1615921409</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="bf0a51d4-0c6a-455f-8136-f05a9c8f77cd">
+        <ModelElementId>132a11aa-2f9e-4aa8-84dd-eda8796e7090</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="7c39fff3-5454-4dfa-a489-fa6a4e2a8410">
+    <Name>Drawer1_2</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="3a89c97c-ff41-4048-a1e7-b696907559b3">
+        <SdsId>4</SdsId>
+        <ChannelId>9</ChannelId>
+        <FunctionId>1615921665</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="c9e6daf8-d7fa-4fd3-8202-a1918726932b">
+        <ModelElementId>ec7abcd7-3561-4db9-a633-c0a590bb8dc2</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="895001ef-bc16-4fff-92fb-8627bb117539">
+    <Name>Drawer2_1</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="06b4ffd8-fed1-49ac-a8fe-ff459dcd2131">
+        <SdsId>4</SdsId>
+        <ChannelId>14</ChannelId>
+        <FunctionId>1618018561</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="8e88ed6e-cf44-48bf-8558-5e9c6abb4d6b">
+        <ModelElementId>2c46d36a-1985-49e5-a82e-99ee61a80fb0</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="7b89c66b-7961-4c9d-9e5e-8e23376320fc">
+    <Name>Drawer2_2</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="510d7859-e650-4c8c-8871-dd1b339441d6">
+        <SdsId>4</SdsId>
+        <ChannelId>15</ChannelId>
+        <FunctionId>1618018817</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="9931e870-0c74-4acd-a53f-6ee24531141d">
+        <ModelElementId>403e2a13-61f2-4de9-9ede-95b8dc77baaf</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="64623aa1-1674-435e-885c-54ec6d59a945">
+    <Name>STO_Conveyor1</Name>
+    <SourceUsages>
+      <FbPortUsage Id="e8d3d71a-4b05-4fa2-b8aa-e3b3e4644e3c">
+        <ModelElementId>3ceac4de-1409-4467-885f-1dbb8e60d42d</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <AliasDeviceIoUsage Id="a8e195dd-db22-4216-86a8-15f4e6272c0a">
+        <SdsId>3</SdsId>
+        <ChannelId>1</ChannelId>
+        <FunctionId>1879113985</FunctionId>
+      </AliasDeviceIoUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="fcb78730-d25d-4634-ae67-d30d16cbbccd">
+    <Name>STO_Conveyor2</Name>
+    <SourceUsages>
+      <FbPortUsage Id="d54849c3-d7ec-4798-800c-fb73ddf25c74">
+        <ModelElementId>02d4df48-0478-454f-a009-9782c78d9cbf</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <AliasDeviceIoUsage Id="70366f49-fa3d-401f-ae79-a672c86a9058">
+        <SdsId>3</SdsId>
+        <ChannelId>3</ChannelId>
+        <FunctionId>1880162561</FunctionId>
+      </AliasDeviceIoUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="ba57a232-6d72-4eab-9762-8a8496ea999b">
+    <Name>Valve_PilotAir</Name>
+    <SourceUsages>
+      <FbPortUsage Id="fedd6af0-b861-42db-93fc-08497788ef06">
+        <ModelElementId>22912362-2986-4226-a8ef-46b8e031041a</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <AliasDeviceIoUsage Id="a73872ef-a9e5-41bb-b10e-64c48378e971">
+        <SdsId>4</SdsId>
+        <ChannelId>1</ChannelId>
+        <FunctionId>1879113985</FunctionId>
+      </AliasDeviceIoUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="5193841f-8396-4c8c-a6da-f8e444843b13">
+    <Name>Valve_MSV6</Name>
+    <SourceUsages>
+      <FbPortUsage Id="ef1a6c24-55a3-4f45-b831-a5304159e825">
+        <ModelElementId>28605247-1437-4692-8f6f-4e1fa39e574d</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <AliasDeviceIoUsage Id="2d5fc5cf-a3ba-4a27-a0b1-de91d55f8146">
+        <SdsId>4</SdsId>
+        <ChannelId>3</ChannelId>
+        <FunctionId>1880162561</FunctionId>
+      </AliasDeviceIoUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="cf8bc0aa-206b-47f6-ac07-eb17b15e823f">
+    <Name>DoorLock_1</Name>
+    <SourceUsages>
+      <FbPortUsage Id="c5f8cd37-9464-44d8-9e47-e6af45c49ffa">
+        <ModelElementId>d5b393d4-9de0-45b5-87d1-593cb7fcfc7b</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <AliasDeviceIoUsage Id="09bccddc-bb6c-41f4-8e7a-dbe707890d24">
+        <SdsId>5</SdsId>
+        <ChannelId>1</ChannelId>
+        <FunctionId>1879113985</FunctionId>
+      </AliasDeviceIoUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="d4785343-15d4-4fd8-b42e-869dbde18a45">
+    <Name>DoorLock_2</Name>
+    <SourceUsages>
+      <FbPortUsage Id="82bba7c9-4e23-4ec0-b3b5-2664ea16cb7d">
+        <ModelElementId>0a8efd61-769d-41d2-9d34-00e4f43a34c9</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <AliasDeviceIoUsage Id="0ce0324c-e7bf-4ce1-ac33-ed4707800c07">
+        <SdsId>5</SdsId>
+        <ChannelId>3</ChannelId>
+        <FunctionId>1880162561</FunctionId>
+      </AliasDeviceIoUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="89bf5c06-e419-4592-ac23-61d0f7950b5f">
+    <Name>EStop_OK</Name>
+    <SourceUsages>
+      <FbPortUsage Id="6bfc32fc-5792-4036-8492-f891291b4020">
+        <ModelElementId>770afc1f-cf9e-46d4-8134-7f0a3ac5d3c1</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="4aba750c-63bc-49e4-90db-02a1e39ea8af">
+        <ModelElementId>3fc9c206-4b57-49ed-a4d2-8033384c7dd7</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="90f0c8e8-0ad1-45e2-8adb-c06e9ed8e4a1">
+    <Name>LightCurtain_OK</Name>
+    <SourceUsages>
+      <FbPortUsage Id="c2ad91cd-8153-41f1-805a-0444f21aaedc">
+        <ModelElementId>68f3c651-e65b-4266-97af-b8f6e0b75003</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="726497d1-0c6b-4fc8-a5bd-23807e9cf502">
+        <ModelElementId>f55d3d04-35d4-4e33-9e23-071792b07578</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="a5ea0280-18c6-4660-ab1c-042ab7c4bd63">
+        <ModelElementId>139d7335-460c-4320-962a-9f82fe2f0894</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="70617789-1576-49c3-874e-1c74735c18f3">
+        <ModelElementId>e61e45ab-6e98-44ba-a343-9524b9260609</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="67d9a6f4-3354-491b-9152-31e18406a570">
+        <ModelElementId>b2d15d36-a23b-4558-baa2-853920c76f82</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="ead9533e-a2c0-44d7-b623-b5abb097c448">
+        <ModelElementId>d493927a-731c-442a-a865-cb4a0121b87d</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="19d443a7-2081-41b7-92bf-9b5777e680f7">
+    <Name>Door_OK</Name>
+    <SourceUsages />
+    <TargetUsages />
+  </Variable>
+  <Variable Id="68f6ed2c-dec5-4cb6-a235-b0f206fa762a">
+    <Name>Drawer1_OK</Name>
+    <SourceUsages>
+      <FbPortUsage Id="d5e873e9-3ac1-4d9e-94d4-a874b89d8ada">
+        <ModelElementId>eb280b57-fa40-4a42-a865-63eb238c181b</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="b582da60-a8b2-4a53-b424-ec8ec1954aae">
+        <ModelElementId>329eb46b-0a21-496e-8030-df551f9c8329</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="7842aa7f-2b82-4c34-b6b1-9bfb3e9236e1">
+    <Name>Drawer2_OK</Name>
+    <SourceUsages />
+    <TargetUsages />
+  </Variable>
+  <Variable Id="09575957-098c-455c-ba2a-14f50e4d7347">
+    <Name>Pressure_OK</Name>
+    <SourceUsages />
+    <TargetUsages />
+  </Variable>
+  <Variable Id="b6d0241e-1623-40c6-ba62-17fcfb28c286">
+    <Name>All_OK</Name>
+    <SourceUsages>
+      <FbPortUsage Id="36551234-46ad-452b-8ccc-eea9d61dd008">
+        <ModelElementId>7ae0837d-5344-4bb4-b0b1-4eb292e39b8e</ModelElementId>
+      </FbPortUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="b2c7b624-cc45-41a1-9de3-ff217c7f7446">
+        <ModelElementId>5f4edfa9-13c3-4a95-95ea-0eae120da09d</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="e3611f8a-9388-4ee6-ab7e-195ed69f3d8f">
+        <ModelElementId>173dacb3-9d47-4693-bce5-970762b37bc3</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="51344aa8-69e1-4c6f-bd59-37f9fcbd83c5">
+        <ModelElementId>f93037a0-7aa4-440d-8831-8b35f76d17aa</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="496c4ede-dac1-411b-a9ce-a9a20ffbe0e1">
+        <ModelElementId>77916d8e-bba8-47ef-9669-ebf0de4d858d</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="9599f600-79cc-4784-be07-04eb81fd777e">
+        <ModelElementId>821b36fd-abfe-4a0a-b100-741b5540c424</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="82dbd922-c280-45e6-82dc-d6f1f89eed55">
+        <ModelElementId>1f04cf44-c394-4210-9392-c99f4b61ec2d</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="f3e8b7e0-cadf-4d4f-a3c8-85da05c79dfb">
+        <ModelElementId>ea49ca50-124f-451f-ba06-f6d4a6e6deaf</ModelElementId>
+      </FbPortUsage>
+      <FbPortUsage Id="a444f7e9-7d02-4fa7-ad41-f1bfb764ebbd">
+        <ModelElementId>d949ee0c-4e99-4e1b-98d2-26c0d54656f6</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="2eb98456-da10-4b61-bf1c-20797235fa57">
+    <Name>Restart_Button</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="017818f4-4473-4c93-a713-e9396bcab761">
+        <SdsId>7</SdsId>
+        <ChannelId>1</ChannelId>
+        <FunctionId>1131179973</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="993921e9-40ac-4266-b4c2-1ab75d63f4ec">
+        <ModelElementId>d69e1766-6f4c-42b0-b57c-71a9cc4c6fc6</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="0f14f0e3-21b2-4111-980d-e1764332229d">
+    <Name>Door_Request</Name>
+    <SourceUsages />
+    <TargetUsages />
+  </Variable>
+  <Variable Id="feac4319-5f5f-4dec-83bd-d6625ac66b67">
+    <Name>Restart_Button_2</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="a84502cf-12ef-4eb1-aaba-ecfafa2d48c1">
+        <SdsId>9</SdsId>
+        <ChannelId>1</ChannelId>
+        <FunctionId>1131179973</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="a8fea5f0-65b2-489b-b845-e9d18a8d90fe">
+        <ModelElementId>9eedc30b-3def-4cdc-be25-3bcd381ef89c</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+  <Variable Id="c93f5521-18a8-4e8c-bbb5-17e1f219552f">
+    <Name>Restart_Button_3</Name>
+    <SourceUsages>
+      <AliasDeviceIoUsage Id="9305cd9b-93c6-4239-8771-fcd2b69cc567">
+        <SdsId>10</SdsId>
+        <ChannelId>1</ChannelId>
+        <FunctionId>1131179973</FunctionId>
+      </AliasDeviceIoUsage>
+    </SourceUsages>
+    <TargetUsages>
+      <FbPortUsage Id="dadccc02-1487-43b8-b4ba-b24e68ee07e9">
+        <ModelElementId>ba5b2cf6-007b-45f7-be23-0e68011646f7</ModelElementId>
+      </FbPortUsage>
+    </TargetUsages>
+  </Variable>
+</GlobalVariables>

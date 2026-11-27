@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="GVL_Safety" Id="{ac326915-283b-4d6c-9376-e07f6ee37a9d}">
+    <Declaration><![CDATA[VAR_GLOBAL
+    // PLC -> safety
+    bRunSafety AT %Q* : BOOL;
+    bRestart AT %Q* : BOOL;
+	bRestart2 AT %Q* : BOOL;
+	bRestart3 AT %Q* : BOOL;
+    bErrAck AT %Q* : BOOL;
+    bDoorRequest AT %Q* : BOOL;
+    // safety -> PLC
+    bSafetyRunning AT %I* : BOOL;
+    bCommError AT %I* : BOOL;
+    bFBError AT %I* : BOOL;
+    bAllOK AT %I* : BOOL;
+    bEStopOK AT %I* : BOOL;
+    bGuardsOK AT %I* : BOOL;
+    // buttons on EL1008 -111KF1
+    bButtonModuleOn AT %I* : BOOL;
+    bButtonReset AT %I* : BOOL;
+    // lamps for PITgatebox 
+	bLampModuleOn AT %Q* : BOOL;
+    bLampReset AT %Q* : BOOL;
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>
